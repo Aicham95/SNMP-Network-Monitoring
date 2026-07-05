@@ -36,24 +36,15 @@ Les principaux objectifs étaient :
 
 ---
 
-## Structure du projet
+## 📂 Contenu du dépôt
 
-SNMP-Network-Monitoring
-│
-├── README.md
-├── Rapport-SNMP-Etudes de la MIB-2.pdf
-│
-├── configurations
-│     ├── ubuntu-server.conf
-│     └── cisco-router.txt
-│
-├── documentation
-│     ├── commandes-utilisees.md
-│     ├── RESULTATS.md
-│     └── PROBLEMES-RENCONTRES.md
-│
-└── images
-      └── topologie.png
+| Élément | Description |
+|---------|-------------|
+| 📄 **README.md** | Présentation du projet et objectifs du TP. |
+| 📑 **Rapport-SNMP-Etudes de la MIB-2.pdf** | Rapport complet du laboratoire. |
+| ⚙️ **configurations/** | Fichiers de configuration Ubuntu Server et Cisco Router. |
+| 📚 **documentation/** | Commandes utilisées, résultats obtenus et difficultés rencontrées. |
+| 🖼️ **images/** | Topologie du réseau et captures d'écran des différentes étapes du TP. |
 
 ---
 
