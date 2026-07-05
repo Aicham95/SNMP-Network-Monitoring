@@ -1,0 +1,13 @@
+! Configuration SNMP Cisco
+
+configure terminal
+
+snmp-server community public RO
+
+snmp-server location UGB
+
+snmp-server contact admin@ugb.edu.sn
+
+end
+
+write memory
